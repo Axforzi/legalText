@@ -282,7 +282,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const currentDate = new Date().toLocaleDateString('es-ES', { year: 'numeric', month: 'long', day: 'numeric' });
         return `
             <h2 style="text-align: center;"><b>Términos y Condiciones</b></h2>
-            <p><i>Los Términos y condiciones fueron actualizados por última vez el ${currentDate}</i></p>
+            <p><i>Los Términos y condiciones fueron actualizados por última vez el enero 1 de mayo, 2024</i></p>
             <h4><b>1. Introducción</b></h4>
             <p>Estos Términos y condiciones se aplican a este sitio web y a las transacciones relacionadas con nuestros productos y servicios. Usted puede estar obligado por contratos adicionales relacionados con su relación con nosotros o con cualquier producto o servicio que reciba de nosotros. Si alguna de las disposiciones de los contratos adicionales entra en conflicto con alguna de las disposiciones de estas Condiciones, las disposiciones de estos contratos adicionales prevalecerán.</p>
             <h4><b>2. Vinculación</b></h4>
